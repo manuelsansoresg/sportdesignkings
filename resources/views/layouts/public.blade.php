@@ -14,7 +14,7 @@
     <header class="bg-gradient-to-r from-teal-500 to-emerald-600">
         <div class="max-w-7xl mx-auto px-4 py-8">
             <div class="flex items-center justify-between">
-                <a href="{{ route('gallery.index') }}" class="text-white text-2xl font-bold">Desings Aimari</a>
+                <a href="{{ route('gallery.index') }}" class="text-white text-2xl font-bold">Kings Sportswear</a>
                 <nav class="text-white text-sm flex items-center gap-6">
                     <a href="{{ route('login') }}" class="hover:underline">Iniciar sesión</a>
                 </nav>
